@@ -1,3 +1,4 @@
+{
 public async void start()
          {
             await new BrowserFetcher().DownloadAsync(BrowserFetcher.DefaultRevision);
@@ -54,3 +55,4 @@ public async void start()
                 browser.CloseAsync();
             }
         }
+}
