@@ -1,4 +1,4 @@
- public async void start()
+` public async void start()
         {
             await new BrowserFetcher().DownloadAsync(BrowserFetcher.DefaultRevision);
             var browser = await Puppeteer.LaunchAsync(new LaunchOptions
@@ -52,4 +52,4 @@
                 }
 
                 browser.CloseAsync();
-            }
+            }`
