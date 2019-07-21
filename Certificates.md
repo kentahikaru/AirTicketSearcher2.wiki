@@ -22,7 +22,7 @@ To je všechno. Pro další informace viz man update-ca-certificates a /usr/shar
 
 http://wiki.cacert.org/FAQ/ImportRootCert/CZ#Debian
 
-
+---------------------------------------------------------------------------------------------------------------------
 
 CA certificates are located in /etc/ssl/certs as well as /usr/share/ca-certificates/ and in some cases /usr/local/share/certificates.
 
